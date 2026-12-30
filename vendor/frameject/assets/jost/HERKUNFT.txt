@@ -1,0 +1,6 @@
+Jost, Version 3.710, Schnitte Regular und Bold, unveränderte Dateien.
+Quelle: https://github.com/indestructible-type/Jost
+Lizenz: SIL Open Font License 1.1 (OFL.txt), kein geschützter Schriftname.
+
+Beim Laden bekommt der Bindestrich mehr Platz (src/fonts.rs, widen_hyphen), sonst laufen zwei
+hintereinander zusammen. Die Dateien hier bleiben, wie sie sind.

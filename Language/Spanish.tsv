@@ -1,0 +1,644 @@
+ Loading ...	 Cargando ...
+ No option matches.	 Ninguna opción coincide.
+ No subfolders.	 No hay subcarpetas.
+ No type matches.	 Ningún tipo coincide.
+ and {} more	 y {} más
+ {} could not be set.	 No se pudieron establecer {}.
+"At startup" needs admin rights and is not offered. Use daily (missed runs catch up) or "At logon".	"Al iniciar el sistema" requiere derechos de administrador y no se ofrece. Use a diario (las ejecuciones perdidas se recuperan) o "Al iniciar sesión".
+, {} hidden	, {} ocultos
+1 entry	1 entrada
+1 job is still running, it will be cancelled.	1 trabajo sigue en ejecución, se cancelará.
+1 job running	1 trabajo en ejecución
+A group {name} already exists.	Ya existe un grupo {name}.
+A key is stored.	Hay una clave guardada.
+A master password is already set.	Ya hay una contraseña maestra definida.
+A remote of this job is in use by another run.	Otra ejecución está usando un remoto de este trabajo.
+A scheduled sync only runs with a valid approval, otherwise the run is skipped.	Un sync programado solo se ejecuta con una aprobación válida; si no, la ejecución se omite.
+A sync needs an approved dry run first.	Un sync necesita primero una simulación aprobada.
+About	Acerca de
+About Syncject	Acerca de Syncject
+Access to the update server	Acceso al servidor de actualizaciones
+Access violation	Infracción de acceso
+Active	Activo
+Active (off: no start, scheduled runs are skipped)	Activo (desactivado: no se inicia y las ejecuciones programadas se omiten)
+Address	Dirección
+Advanced	Avanzado
+All options	Todas las opciones
+Already exists	Ya existe
+An update is being installed, the explorer is off until then.	Se está instalando una actualización; el explorador estará desactivado hasta que termine.
+Apply	Aplicar
+Approval missing, scheduled sync will be skipped	Falta la aprobación, el sync programado se omitirá
+Approve and run	Aprobar y ejecutar
+Approve despite the errors	Aprobar a pesar de los errores
+Approve only	Solo aprobar
+At logon	Al iniciar sesión
+At startup	Al iniciar el sistema
+Automatic (language of Windows)	Automático (idioma de Windows)
+Backup loaded	Copia de seguridad cargada
+Bandwidth	Ancho de banda
+C++ exception	Excepción de C++
+Cancel	Cancelar
+Cannot determine the app folder: {detail}	No se puede determinar la carpeta de la aplicación: {detail}
+Cannot fetch the host key of {host}:{port}: {detail}	No se puede obtener la clave de host de {host}:{port}: {detail}
+Cannot list the folder {path}: {detail}	No se puede listar la carpeta {path}: {detail}
+Cannot open {path}: {detail}	No se puede abrir {path}: {detail}
+Cannot point to other remotes of Syncject, only to local paths.	No puede apuntar a otros remotos de Syncject, solo a rutas locales.
+Cannot read back the renewed token at {path}: {detail}	No se puede volver a leer el token renovado en {path}: {detail}
+Cannot read the configuration {path}: {detail}	No se puede leer la configuración {path}: {detail}
+Cannot read the file {path}: {detail}	No se puede leer el archivo {path}: {detail}
+Cannot read the history {path}: {detail}	No se puede leer el historial {path}: {detail}
+Cannot read the key file {path}: {detail}	No se puede leer el archivo de clave {path}: {detail}
+Cannot read the log {path}: {detail}	No se puede leer el registro {path}: {detail}
+Cannot run rclone: {detail}	No se puede ejecutar rclone: {detail}
+Cannot save the configuration: {detail}	No se puede guardar la configuración: {detail}
+Cannot start {what}: {detail}	No se puede iniciar {what}: {detail}
+Cannot write rclone to {path}: {detail}	No se puede escribir rclone en {path}: {detail}
+Cannot write the history {path}: {detail}	No se puede escribir el historial {path}: {detail}
+Cannot write {what} at {path}: {detail}	No se puede escribir {what} en {path}: {detail}
+Change	Cambiar
+Change master password	Cambiar contraseña maestra
+Change master password...	Cambiar contraseña maestra...
+Check automatically, every	Comprobar automáticamente, cada
+Check for updates first.	Primero busque actualizaciones.
+Check for updates...	Buscar actualizaciones...
+Check host key	Comprobar clave de host
+Check now	Comprobar ahora
+Checking ...	Buscando ...
+Checks	Comprobaciones
+Checksum does not match: {name}	La suma de comprobación no coincide: {name}
+Choose SSH key	Elegir clave SSH
+Choose folder	Elegir carpeta
+Choose hidden files...	Elegir archivos ocultos...
+Choose key...	Elegir clave...
+Choose rclone.exe	Elegir rclone.exe
+Classic	Classic
+Clear search	Borrar búsqueda
+Close	Cerrar
+Close window	Cerrar ventana
+Command	Comando
+Compare it with the server (ssh-keygen -lf on the host key) before you trust it.	Compárela con la del servidor (ssh-keygen -lf sobre la clave de host) antes de confiar en ella.
+Compiled on	Compilado el
+Confirmed for this host and port.	Confirmada para este host y puerto.
+Connect timeout	Tiempo límite de conexión
+Connecting	Al conectar
+Connection	Conexión
+Connection test failed: {detail}	Error en la prueba de conexión: {detail}
+Copied	Copiado
+Copied new	Copiado (nuevo)
+Copy	Copiar
+Copy path	Copiar ruta
+Copy to clipboard	Copiar al portapapeles
+Copy to the other column	Copiar a la otra columna
+Copy {} to {}	Copiar {} a {}
+Could not replace {path}: {detail}	No se pudo reemplazar {path}: {detail}
+Could not restart Syncject: {detail}	No se pudo reiniciar Syncject: {detail}
+Create	Crear
+Create job	Crear trabajo
+Credentials not readable	Credenciales ilegibles
+Ctrl	Ctrl
+Ctrl+L	Ctrl+L
+Ctrl+N	Ctrl+N
+Current password	Contraseña actual
+Customize toolbar ...	Personalizar barra de herramientas ...
+Cut	Cortar
+Daily	A diario
+Daily {}	A diario {}
+Dark themes	Temas oscuros
+Data: {}	Datos: {}
+Date updated	Fecha actualizada
+Default	Predeterminado
+Default: {}	Predeterminado: {}
+Defaults	Restablecer
+Del	Supr
+Delete	Eliminar
+Delete at most	Eliminar como máximo
+Delete credentials?	¿Eliminar las credenciales?
+Delete for good?	¿Eliminar definitivamente?
+Delete from history	Eliminar del historial
+Delete group	Eliminar grupo
+Delete group {}? The jobs are kept and end up without a group.	¿Eliminar el grupo {}? Los trabajos se conservan y quedan sin grupo.
+Delete job?	¿Eliminar el trabajo?
+Delete on the target	Eliminar en el destino
+Delete remote?	¿Eliminar el remoto?
+Delete run?	¿Eliminar la ejecución?
+Delete the stored value	Eliminar el valor guardado
+Deleted	Eliminado
+Deletes files on the target that are missing in the source.	Elimina en el destino los archivos que faltan en el origen.
+Deletes on the target what the source lacks. At most	Elimina en el destino lo que falta en el origen. Máximo
+Details	Detalles
+Details and history	Detalles e historial
+Discard	Descartar
+Discard changes?	¿Descartar los cambios?
+Domain	Dominio
+Don't list the target first (good for few files into a large target)	No listar antes el destino (útil para pocos archivos en un destino grande)
+Download	Descargar
+Download to	Descargar en
+Download to...	Descargar en...
+Downloading ...	Descargando ...
+Drawing: CPU, no graphics card	Dibujo: CPU, sin tarjeta gráfica
+Drawing: WebGL in the browser	Dibujo: WebGL en el navegador
+Dry run	Simulación
+Dry run: {}	Simulación: {}
+Duplicate...	Duplicar...
+Edit	Editar
+Edit job: {}	Editar trabajo: {}
+Edit remote: {}	Editar remoto: {}
+Edit...	Editar...
+Enter	Intro
+Enter drive_id and drive_type under Advanced, rclone does not detect them here.	Introduzca drive_id y drive_type en Avanzado, rclone no los detecta aquí.
+Enter the Windows password again (edit job)	Vuelva a introducir la contraseña de Windows (editar trabajo)
+Enter the Windows password for "Run whether user is logged on or not".	Introduzca la contraseña de Windows para "Ejecutar tanto si el usuario inició sesión como si no".
+Enter the time as HH:MM, e.g. 02:30.	Introduzca la hora como HH:MM, p. ej. 02:30.
+Error	Error
+Errors	Errores
+Every	Cada
+Every few minutes or hours	Cada pocos minutos u horas
+Every {} h from {}	Cada {} h desde las {}
+Every {} min from {}	Cada {} min desde las {}
+Exclude	Excluir
+Exit	Salir
+Exit Syncject?	¿Salir de Syncject?
+Explorer	Explorador
+Fast listing (fewer requests, more memory)	Listado rápido (menos solicitudes, más memoria)
+Fault in a Windows component	Error en un componente de Windows
+Fetch again	Obtener de nuevo
+File	Archivo
+Files	Archivos
+Filters	Filtros
+Find...	Buscar...
+Folder created	Carpeta creada
+Folder deleted	Carpeta eliminada
+Folder icons	Iconos de carpeta
+Folder icons can only be repaired on a local target.	Los iconos de carpeta solo se pueden reparar en un destino local.
+Folder on {}	Carpeta en {}
+Font	Fuente
+Font size	Tamaño de fuente
+For folders the choice applies to every file inside. What only exists on the target is always kept.	En las carpetas, la elección se aplica a todos los archivos que contienen. Lo que solo existe en el destino se conserva siempre.
+Forgot password?	¿Olvidó la contraseña?
+Fri	Vie
+From	Desde
+General	General
+GitHub does not accept further requests from here right now. Please try again in an hour.	GitHub no admite más solicitudes desde aquí en este momento. Inténtelo de nuevo dentro de una hora.
+Goes only to Task Scheduler, Syncject does not store it.	Solo se envía al Programador de tareas, Syncject no la guarda.
+Group	Grupo
+Group name	Nombre del grupo
+Help	Ayuda
+Hidden files	Archivos ocultos
+Hide	Ocultar
+Hide names starting with a dot (.git, .ssh)	Ocultar los nombres que empiezan por punto (.git, .ssh)
+Hide password	Ocultar contraseña
+Hide protected system files and the names below	Ocultar los archivos protegidos del sistema y los nombres siguientes
+Host	Host
+Host key	Clave de host
+Illegal instruction	Instrucción no válida
+Include beta versions	Incluir versiones beta
+Include subfolders	Incluir subcarpetas
+Install	Instalar
+Installed: {} ({})	Instalado: {} ({})
+Interval between 5 minutes and 7 days.	Intervalo entre 5 minutos y 7 días.
+Invalid name: {name}	Nombre no válido: {name}
+Invalid release address: {url}	Dirección de la versión no válida: {url}
+Job	Trabajo
+Job disabled	Trabajo desactivado
+Jobs	Trabajos
+Jobs using an online service (OAuth) cannot be scheduled.	Los trabajos que usan un servicio en línea (OAuth) no se pueden programar.
+Jobs using an online service with browser sign-in cannot be scheduled.	Los trabajos que usan un servicio en línea con inicio de sesión en el navegador no se pueden programar.
+Keep it	Conservar
+Key for scheduled runs missing, save the job again	Falta la clave para las ejecuciones programadas, vuelva a guardar el trabajo
+Key passphrase	Frase de la clave
+Kind	Tipo
+Language	Idioma
+Large	Grande
+Large (125 %)	Grande (125 %)
+Later	Más tarde
+Licenses	Licencias
+Light and dark like Windows	Claro y oscuro como Windows
+Light and dark like the browser	Claro y oscuro como el navegador
+Light themes	Temas claros
+Link skipped	Vínculo omitido
+List with details	Lista con detalles
+Loading ...	Cargando ...
+Loading a file to open it ...	Cargando un archivo para abrirlo ...
+Loading the report ...	Cargando el informe ...
+Location	Ubicación
+Lock	Bloquear
+Lock window size	Bloquear tamaño de ventana
+Locking needs a master password. You can set one up in the File menu.	Para bloquear se necesita una contraseña maestra. Puede configurarla en el menú Archivo.
+Log: {}	Registro: {}
+Master password	Contraseña maestra
+Maximize	Maximizar
+Medium	Mediano
+Menu	Menú
+Menu bar	Barra de menús
+Menu in the title bar	Menú en la barra de título
+Message	Mensaje
+Minimize	Minimizar
+Missing in the release folder: {name}	Falta en la carpeta de la versión: {name}
+Missing in the release: {name}	Falta en la versión: {name}
+Missing: {}	Falta: {}
+Mode	Modo
+Modified	Modificado
+Mon	Lun
+Move	Mover
+Move down	Mover abajo
+Move schedule here	Traer la programación aquí
+Move to	Mover a
+Move to the other column	Mover a la otra columna
+Move to...	Mover a...
+Move up	Mover arriba
+Move {} entries, folder on the same side:	Mover {} entradas, carpeta en el mismo lado:
+Move {} to {}	Mover {} a {}
+Move {}, folder on the same side:	Mover {}, carpeta en el mismo lado:
+Moved	Movido
+Name	Nombre
+New folder	Nueva carpeta
+New folder...	Nueva carpeta...
+New group	Nuevo grupo
+New group...	Nuevo grupo...
+New job	Nuevo trabajo
+New job in this group...	Nuevo trabajo en este grupo...
+New job...	Nuevo trabajo...
+New job: {}	Nuevo trabajo: {}
+New password	Nueva contraseña
+New remote	Nuevo remoto
+New remote...	Nuevo remoto...
+New version of rclone	Nueva versión de rclone
+Next run	Próxima ejecución
+Next run {}	Próxima ejecución {}
+Next run: {}, {}	Próxima ejecución: {}, {}
+No	No
+No group	Sin grupo
+No job running	Ningún trabajo en ejecución
+No jobs yet.	Aún no hay trabajos.
+No master password has been set yet.	Aún no se ha definido ninguna contraseña maestra.
+No output in this session yet.	Aún no hay salida en esta sesión.
+No remotes yet. A remote is a server or online storage that jobs sync with.	Aún no hay remotos. Un remoto es un servidor o un almacenamiento en línea con el que sincronizan los trabajos.
+No runs yet.	Aún no hay ejecuciones.
+No target	Sin destino
+Normal	Normal
+Not a valid duration, for example 30s, 5m or 1h30m.	Duración no válida, por ejemplo 30s, 5m o 1h30m.
+Not a valid size, for example 10M or 1.5G.	Tamaño no válido, por ejemplo 10M o 1.5G.
+Not confirmed yet, the test will ask.	Aún sin confirmar, la prueba lo preguntará.
+Not in the archive: {name}	No está en el archivo comprimido: {name}
+Not while a job or a transfer is running.	No es posible mientras haya un trabajo o una transferencia en curso.
+Nothing found.	No se ha encontrado nada.
+Nothing selected.	No hay nada seleccionado.
+Nothing to transfer	No hay nada que transferir
+Notice	Aviso
+On weekdays	Los días de la semana elegidos
+One name per line, * and ? are allowed, e.g. ~$* for Office lock files.	Un nombre por línea; se permiten * y ?, p. ej. ~$* para los archivos de bloqueo de Office.
+One pattern per line. Browser/** matches every level, /Browser/** only the root.	Un patrón por línea. Browser/** coincide en todos los niveles, /Browser/** solo en la raíz.
+Only new	Solo nuevos
+Only these	Solo estos
+Open	Abrir
+Open a folder in the other column first.	Abra primero una carpeta en la otra columna.
+Open data folder	Abrir carpeta de datos
+Open last log	Abrir último registro
+Open log	Abrir registro
+Other type	Otro tipo
+Overwrite	Sobrescribir
+Own file...	Archivo propio...
+Password	Contraseña
+Password or key, one is enough.	Contraseña o clave, con una basta.
+Password or token	Contraseña o token
+Paste	Pegar
+Path left	Ruta izquierda
+Path right	Ruta derecha
+Pick a job on the left.	Elija un trabajo a la izquierda.
+Pick at least one weekday.	Elija al menos un día de la semana.
+Please enter a number.	Introduzca un número.
+Please enter a whole number.	Introduzca un número entero.
+Please wait ...	Espere ...
+Port	Puerto
+Recent runs	Ejecuciones recientes
+Release tool: {path}: {detail}	Herramienta de publicación: {path}: {detail}
+Release {version} has no update information.	La versión {version} no tiene información de actualización.
+Reload	Recargar
+Remotes	Remotos
+Remove	Quitar
+Remove master password	Quitar contraseña maestra
+Remove master password...	Quitar contraseña maestra...
+Rename	Cambiar nombre
+Rename group	Cambiar nombre del grupo
+Rename...	Cambiar nombre...
+Repair folder icons on the target	Reparar iconos de carpeta en el destino
+Repeat new password	Repetir nueva contraseña
+Replaced	Reemplazado
+Restore	Restaurar
+Result	Resultado
+Run now	Ejecutar ahora
+Run on a schedule via Windows Task Scheduler, even when Syncject is closed	Ejecutar según una programación mediante el Programador de tareas de Windows, incluso con Syncject cerrado
+Run whether user is logged on or not	Ejecutar tanto si el usuario inició sesión como si no
+Running for	Activo desde hace
+Running job	Trabajo en ejecución
+Running jobs are being cancelled and saved.	Los trabajos en ejecución se están cancelando y guardando.
+SSH key	Clave SSH
+Sat	Sáb
+Save	Guardar
+Saving ...	Guardando ...
+Schedule	Programación
+Schedule active	Programación activa
+Schedule paused	Programación en pausa
+Scheduled on {host}	Programado en {host}
+Scheduled on {}. It runs there, not here.	Programado en {}. Se ejecuta allí, no aquí.
+Scheduled run skipped: {}	Ejecución programada omitida: {}
+Search	Buscar
+Search options	Buscar opciones
+Search: {}	Búsqueda: {}
+Select all	Seleccionar todo
+Server error {status}: {url}	Error del servidor {status}: {url}
+Server not reachable: {detail}	No se puede acceder al servidor: {detail}
+Set	Definido
+Set up	Configurar
+Set up a master password there and copy the folder again, or start here without the stored credentials.	Configure allí una contraseña maestra y vuelva a copiar la carpeta, o empiece aquí sin las credenciales guardadas.
+Set up master password	Configurar contraseña maestra
+Set up master password...	Configurar contraseña maestra...
+Shaded bars	Barras con degradado
+Show hidden files	Mostrar archivos ocultos
+Show labels	Mostrar etiquetas
+Show log	Mostrar registro
+Show password	Mostrar contraseña
+Show report...	Mostrar informe...
+Show toolbar	Mostrar barra de herramientas
+Sign in	Iniciar sesión
+Sign in again	Volver a iniciar sesión
+Sign in with the provider in your browser ...	Inicie sesión con el proveedor en su navegador ...
+Sign-in	Inicio de sesión
+Sign-in refused: no access to the releases.	Inicio de sesión rechazado: sin acceso a las versiones.
+Signing in with the provider failed: {detail}	Error al iniciar sesión con el proveedor: {detail}
+Single menu button	Un solo botón de menú
+Size	Tamaño
+Size:	Tamaño:
+Skip Windows system folders (System Volume Information, recycle bin)	Omitir las carpetas de sistema de Windows (System Volume Information, papelera de reciclaje)
+Slightly larger (110 %)	Algo más grande (110 %)
+Small	Pequeño
+Small (90 %)	Pequeño (90 %)
+Source	Origen
+Source and target are the same folder.	El origen y el destino son la misma carpeta.
+Source is the left column, target the right	El origen es la columna izquierda, el destino la derecha
+Source is the right column, target the left	El origen es la columna derecha, el destino la izquierda
+Source path	Ruta de origen
+Stack overflow	Desbordamiento de pila
+Start	Iniciar
+Start without credentials	Empezar sin credenciales
+Started	Iniciado
+State	Estado
+Stop asking	No volver a preguntar
+Sun	Dom
+Swap source and target	Intercambiar origen y destino
+Sync and back up files with rclone	Sincronice y haga copias de seguridad de archivos con rclone
+Syncject can download version {} from rclone.org now (about {} MB). It then checks that the file is unchanged.	Syncject puede descargar ahora la versión {} de rclone.org (unos {} MB). Después comprueba que el archivo no se haya modificado.
+Syncject cannot be locked while a job or a transfer is running.	Syncject no se puede bloquear mientras haya un trabajo o una transferencia en curso.
+Syncject cannot be updated while a job is running.	Syncject no se puede actualizar mientras haya un trabajo en ejecución.
+Syncject cannot start	Syncject no puede iniciarse
+Syncject crashed last time	Syncject se bloqueó inesperadamente la última vez
+Syncject is already running from this folder.	Syncject ya se está ejecutando desde esta carpeta.
+Syncject is locked. Unlock it first.	Syncject está bloqueado. Desbloquéelo primero.
+Syncject is up to date.	Syncject está actualizado.
+Syncject sets --{flag} itself, it is not allowed in a job.	Syncject establece --{flag} por sí mismo, no se permite en un trabajo.
+Syncject then asks for it at every start. Without it nobody gets at the stored credentials, not even you. Scheduled runs keep working without input.	A partir de entonces, Syncject la pedirá en cada inicio. Sin ella, nadie puede acceder a las credenciales guardadas, ni siquiera usted. Las ejecuciones programadas siguen funcionando sin intervención.
+Syncject then starts without a password. The credentials stay encrypted, your Windows account on this PC keeps the key. Anyone at your signed-in PC can then use Syncject.	Syncject se iniciará entonces sin contraseña. Las credenciales siguen cifradas y su cuenta de Windows en este equipo guarda la clave. Cualquiera que use su equipo con la sesión iniciada podrá usar Syncject.
+Syncject transfers files with rclone, a separate free program. No jobs can run without it.	Syncject transfiere archivos con rclone, un programa gratuito independiente. Sin él no se puede ejecutar ningún trabajo.
+Table	Tabla
+Target	Destino
+Target path	Ruta de destino
+Task Scheduler denies access.	El Programador de tareas deniega el acceso.
+Task Scheduler error ({code}).	Error del Programador de tareas ({code}).
+Task missing in Task Scheduler, save the job again	Falta la tarea en el Programador de tareas, vuelva a guardar el trabajo
+Task points to another folder, save the job again	La tarea apunta a otra carpeta, vuelva a guardar el trabajo
+Test connection	Probar conexión
+Testing ...	Probando ...
+That did not work	No ha funcionado
+The Windows account could not be determined: {detail}	No se pudo determinar la cuenta de Windows: {detail}
+The app folder {path} is not writable. Put Syncject in a folder you can write to.	No se puede escribir en la carpeta de la aplicación {path}. Ponga Syncject en una carpeta en la que pueda escribir.
+The app folder {} is not writable. Put Syncject in a folder you can write to.	No se puede escribir en la carpeta de la aplicación {}. Ponga Syncject en una carpeta en la que pueda escribir.
+The chosen SSH key is gone. Please choose it again.	La clave SSH elegida ya no existe. Vuelva a elegirla.
+The configuration was damaged, the backup was loaded instead. The broken file was moved to {}.	La configuración estaba dañada y se ha cargado la copia de seguridad. El archivo dañado se ha movido a {}.
+The configuration {path} is damaged and there is no backup: {detail}	La configuración {path} está dañada y no hay copia de seguridad: {detail}
+The connection works.	La conexión funciona.
+The download was cancelled.	La descarga se canceló.
+The download was cut off. Please try again.	La descarga se interrumpió. Inténtelo de nuevo.
+The downloaded file is not a valid ZIP archive.	El archivo descargado no es un archivo ZIP válido.
+The downloaded file is not the expected one and was discarded.	El archivo descargado no es el esperado y se ha descartado.
+The dry run failed. The log tells you why.	La simulación ha fallado. El registro indica el motivo.
+The dry run had {count} errors.	La simulación tuvo {count} errores.
+The dry run was cancelled and cannot be approved.	La simulación se canceló y no se puede aprobar.
+The event loop could not be started: 	No se pudo iniciar el bucle de eventos: 
+The event loop was aborted: 	El bucle de eventos se interrumpió: 
+The explorer's rclone service does not respond.	El servicio rclone del explorador no responde.
+The explorer's rclone service does not start: {detail}	El servicio rclone del explorador no se inicia: {detail}
+The explorer's rclone service refuses access.	El servicio rclone del explorador deniega el acceso.
+The field {field} is a secret. Enter it in its password field, not as a plain value.	El campo {field} es un secreto. Introdúzcalo en su campo de contraseña, no como valor normal.
+The field {field} must not contain a line break.	El campo {field} no puede contener un salto de línea.
+The file is locked by another program right now and cannot be opened (for example by Windows itself). rclone says: {detail}	El archivo está bloqueado ahora por otro programa y no se puede abrir (por ejemplo, por el propio Windows). rclone dice: {detail}
+The group needs a name.	El grupo necesita un nombre.
+The group no longer exists.	El grupo ya no existe.
+The history entry and its log file will be deleted.	Se eliminarán la entrada del historial y su archivo de registro.
+The job has changed since the dry run. Start a new dry run.	El trabajo ha cambiado desde la simulación. Inicie una nueva simulación.
+The job is already running.	El trabajo ya está en ejecución.
+The job is disabled.	El trabajo está desactivado.
+The job is running on its schedule and writes its log to a file.	El trabajo se está ejecutando según su programación y escribe su registro en un archivo.
+The job is running.	El trabajo está en ejecución.
+The job needs an approved dry run before the next run.	El trabajo necesita una simulación aprobada antes de la próxima ejecución.
+The job {job} is disabled.	El trabajo {job} está desactivado.
+The job's lock file cannot be created: {detail}	No se puede crear el archivo de bloqueo del trabajo: {detail}
+The key for scheduled runs cannot be opened here.	La clave para las ejecuciones programadas no se puede abrir aquí.
+The key for scheduled runs could not be saved: {detail}	No se pudo guardar la clave para las ejecuciones programadas: {detail}
+The key for scheduled runs is missing.	Falta la clave para las ejecuciones programadas.
+The key for scheduled runs no longer matches the vault.	La clave para las ejecuciones programadas ya no coincide con el almacén de claves.
+The list of opened files cannot be saved: {detail}	No se puede guardar la lista de archivos abiertos: {detail}
+The master password has been changed.	Se ha cambiado la contraseña maestra.
+The master password is removed, Syncject starts without it from now on.	Se ha quitado la contraseña maestra; a partir de ahora Syncject se inicia sin ella.
+The master password is set up.	Se ha configurado la contraseña maestra.
+The option --{flag} is a secret. Enter it in its password field, not as a plain value.	La opción --{flag} es un secreto. Introdúzcala en su campo de contraseña, no como valor normal.
+The password must not be empty.	La contraseña no puede estar vacía.
+The password needs at least {} characters.	La contraseña necesita al menos {} caracteres.
+The program is being closed.	El programa se está cerrando.
+The program kept running or was just being closed.	El programa siguió funcionando o se estaba cerrando en ese momento.
+The remote is still used by these jobs: {jobs}	Estos trabajos todavía usan el remoto: {jobs}
+The repeated password does not match yet.	La contraseña repetida aún no coincide.
+The report is in {}.	El informe está en {}.
+The server shows a different host key than stored. Check the remote before you trust it again.	El servidor muestra una clave de host distinta de la guardada. Compruebe el remoto antes de volver a confiar en él.
+The sign-in has expired. Please sign in again.	La sesión ha caducado. Vuelva a iniciar sesión.
+The signing key is invalid: {detail}	La clave de firma no es válida: {detail}
+The stored passwords and keys will be deleted, remotes and jobs are kept. You then enter the passwords again. A sync needs a dry run again before its next run. Really delete?	Se eliminarán las contraseñas y claves guardadas; los remotos y trabajos se conservan. Después deberá volver a introducir las contraseñas. Un sync necesitará de nuevo una simulación antes de su próxima ejecución. ¿Eliminar de verdad?
+The target already has: {}	El destino ya tiene: {}
+The task could not be created ({code}).	No se pudo crear la tarea ({code}).
+The task is missing in Task Scheduler.	Falta la tarea en el Programador de tareas.
+The update information is not signed by the publisher.	La información de actualización no está firmada por el editor.
+The vault is damaged.	El almacén de claves está dañado.
+The window could not be opened: 	No se pudo abrir la ventana: 
+There is a newer version.	Hay una versión más reciente.
+These {} entries will be deleted for good, no recycle bin:	Estas {} entradas se eliminarán definitivamente, sin papelera de reciclaje:
+This PC	Este equipo
+This account may not log on as a batch job (policy). Running without logon is not possible here.	Esta cuenta no puede iniciar sesión como trabajo por lotes (directiva). Aquí no es posible ejecutar sin iniciar sesión.
+This change voids the approval, the next run needs a new dry run.	Este cambio anula la aprobación; la próxima ejecución necesita una nueva simulación.
+This entry will be deleted for good, no recycle bin:	Esta entrada se eliminará definitivamente, sin papelera de reciclaje:
+This folder is empty.	Esta carpeta está vacía.
+This folder was used without a master password on another PC or under another Windows account. Its credentials can only be opened there.	Esta carpeta se usó sin contraseña maestra en otro equipo o con otra cuenta de Windows. Sus credenciales solo se pueden abrir allí.
+This installation is distributed centrally. The update comes from IT and not through Syncject.	Esta instalación se distribuye de forma centralizada. La actualización llega a través del departamento de TI y no mediante Syncject.
+This is what Syncject runs for this job. Secrets are not shown.	Esto es lo que Syncject ejecuta para este trabajo. Los secretos no se muestran.
+This is what the run would change. Nothing has happened yet.	Esto es lo que cambiaría la ejecución. Todavía no ha pasado nada.
+This job no longer exists.	Este trabajo ya no existe.
+This needs a master password first.	Para esto se necesita primero una contraseña maestra.
+This opened file is no longer known.	Este archivo abierto ya no se conoce.
+This remote is not available in the explorer (OAuth or SFTP without host key).	Este remoto no está disponible en el explorador (OAuth o SFTP sin clave de host).
+This remote no longer exists.	Este remoto ya no existe.
+This remote was changed. The explorer picks it up as soon as the running transfer is done.	Este remoto ha cambiado. El explorador lo aplicará en cuanto termine la transferencia en curso.
+This run is no longer in the history.	Esta ejecución ya no está en el historial.
+This run no longer exists.	Esta ejecución ya no existe.
+This run was not a dry run.	Esta ejecución no fue una simulación.
+Thu	Jue
+Tiles	Mosaicos
+Time	Hora
+Timeout	Tiempo agotado
+Toolbar entries (check = visible)	Entradas de la barra de herramientas (marca = visible)
+Transfer	Transferencia
+Transfers	Transferencias
+Trust	Confiar
+Tue	Mar
+Type	Tipo
+Undo	Deshacer
+Unexpected answer from the server: {detail}	Respuesta inesperada del servidor: {detail}
+Unknown remote type: {backend}	Tipo de remoto desconocido: {backend}
+Unknown type: {}	Tipo desconocido: {}
+Unlock	Desbloquear
+Unlock Syncject	Desbloquear Syncject
+Unsaved changes in "{}" will be lost.	Se perderán los cambios sin guardar en "{}".
+Up one level	Subir un nivel
+Update	Actualización
+Upload	Subir
+Use this folder	Usar esta carpeta
+Used by	Usada por
+User	Usuario
+Vendor	Proveedor
+Version	Versión
+Version {} is available	La versión {} está disponible
+Version {} is available.	La versión {} está disponible.
+Very large (150 %)	Muy grande (150 %)
+View	Ver
+Waiting for rclone ...	Esperando a rclone ...
+Warning	Advertencia
+Warning: the host key of {} has changed. Either the server was reinstalled or someone is impersonating it. Only trust it if you know why.	Advertencia: la clave de host de {} ha cambiado. O bien se ha reinstalado el servidor o alguien se está haciendo pasar por él. Confíe en ella solo si conoce el motivo.
+Wed	Mié
+Weekdays	Días de la semana
+When	Cuándo
+Which kind of remote?	¿Qué tipo de remoto?
+Will be deleted on save.	Se eliminará al guardar.
+Window size is locked, click to unlock	Tamaño de ventana bloqueado, haga clic para desbloquearlo
+Windows password	Contraseña de Windows
+Windows rejects the password.	Windows rechaza la contraseña.
+Without details the built-in read access applies.	Sin datos se aplica el acceso de lectura integrado.
+Would copy	Se copiaría
+Would create folder	Se crearía la carpeta
+Would delete	Se eliminaría
+Would delete folder	Se eliminaría la carpeta
+Would move	Se movería
+Would update date	Se actualizaría la fecha
+Wrong password.	Contraseña incorrecta.
+Yes	Sí
+You have changes that are not saved yet.	Tiene cambios sin guardar.
+You have rclone {}. This version of Syncject is tested with {}.	Tiene rclone {}. Esta versión de Syncject se ha probado con {}.
+and {} more	y {} más
+and {} more, see the log	y {} más, ver el registro
+approval missing	falta la aprobación
+approval missing, dry run needed	falta la aprobación, se necesita una simulación
+cancelled	cancelado
+cancelled, {}	cancelado, {}
+copy {}	copiar {}
+copy: add to the target, delete nothing	copy: añadir al destino, no eliminar nada
+days	días
+disabled	desactivado
+done	hecho
+dry run	simulación
+error	error
+error before start	error antes de iniciar
+error, see history	error, ver historial
+error, {}	error, {}
+files, empty: all	archivos, vacío: todos
+finished	finalizado
+for example 10M, empty means unlimited	por ejemplo 10M, vacío significa sin límite
+host key missing, save it in the remote	falta la clave de host, guárdela en el remoto
+hours	horas
+in parallel, empty means rclone default	en paralelo, vacío significa el valor predeterminado de rclone
+installed for all users	instalado para todos los usuarios
+installed for this user	instalado para este usuario
+job no longer exists	el trabajo ya no existe
+key missing	falta la clave
+key missing, save the job again in Syncject	falta la clave, vuelva a guardar el trabajo en Syncject
+last {} of {} lines	últimas {} de {} líneas
+manual	manual
+minutes	minutos
+move {}	mover {}
+never run	nunca ejecutado
+no schedule	sin programación
+not known to rclone, passed on anyway	desconocida para rclone, se le pasa igualmente
+off	desactivado
+on	activado
+one per line	uno por línea
+online service cannot be scheduled	servicio en línea no programable
+online service, not available in the explorer	servicio en línea, no disponible en el explorador
+or new group	o nuevo grupo
+portable	portátil
+rclone cannot be replaced while it is running.	No se puede reemplazar rclone mientras se está ejecutando.
+rclone could not obscure a password: {detail}	rclone no pudo ofuscar una contraseña: {detail}
+rclone did not list the deletions because of errors. The real sync would not delete anything either.	rclone no ha listado las eliminaciones debido a errores. El sync real tampoco eliminaría nada.
+rclone is missing	Falta rclone
+rclone is missing, download...	Falta rclone, descargar...
+rclone is missing. Expected at {path}.	Falta rclone. Se esperaba en {path}.
+rclone not found	No se ha encontrado rclone
+rclone returned unexpected data ({what}): {detail}	rclone devolvió datos inesperados ({what}): {detail}
+rclone says: {detail}	rclone dice: {detail}
+running	en ejecución
+running (scheduled)	en ejecución (programado)
+running, {} %	en ejecución, {} %
+schedule belongs to another computer	la programación pertenece a otro equipo
+scheduled	programado
+seconds until connected	segundos hasta conectar
+seconds without data	segundos sin datos
+signed in	sesión iniciada
+skipped	omitido
+skipped, {}	omitido, {}
+still running	sigue en ejecución
+stored	guardado
+sync then deletes on the target only what matches these patterns.	sync solo elimina entonces en el destino lo que coincide con estos patrones.
+sync: make the target equal the source	sync: igualar el destino al origen
+to	a
+to the left column	a la columna izquierda
+to the right column	a la columna derecha
+to {}	a {}
+today, {}	hoy, {}
+tomorrow, {}	mañana, {}
+unknown backend	backend desconocido
+was still running	seguía en ejecución
+with errors	con errores
+yesterday, {}	ayer, {}
+{name} already exists here.	{name} ya existe aquí.
+{name} cannot be copied or moved into itself.	{name} no se puede copiar ni mover dentro de sí mismo.
+{name} has been changed on the remote in the meantime.	{name} ha cambiado en el remoto entretanto.
+{name} is a folder.	{name} es una carpeta.
+{name} no longer exists.	{name} ya no existe.
+{path} does not match the built-in public key.	{path} no coincide con la clave pública integrada.
+{path} does not report a readable rclone version.	{path} no indica una versión de rclone legible.
+{path} is outside the app folder.	{path} está fuera de la carpeta de la aplicación.
+{remote} has no host key. Fetch it in the remote form and check it.	{remote} no tiene clave de host. Obténgala en el formulario del remoto y compruébela.
+{} active	{} activos
+{} and {} more	{} y {} más
+{} copy	{} copia
+{} entries	{} entradas
+{} folder icons set.	{} iconos de carpeta establecidos.
+{} has been changed on the server in the meantime. Overwrite?	{} también ha cambiado en el servidor entretanto. ¿Sobrescribir?
+{} has changed. Upload it back to {}?	{} ha cambiado. ¿Volver a subirlo a {}?
+{} jobs are still running, they will be cancelled.	{} trabajos siguen en ejecución, se cancelarán.
+{} jobs running	{} trabajos en ejecución
+{} left	quedan {}
+{} lines	{} líneas
+{} of {}	{} de {}
+{} of {} files	{} de {} archivos
+{} of {} selected, {}	{} de {} seleccionados, {}
+{} opened files are changed and not uploaded. They are kept, Syncject asks again at the next start.	{} archivos abiertos se han modificado y no se han subido. Se conservan y Syncject volverá a preguntar en el próximo inicio.
+{} reports this fingerprint:	{} indica esta huella digital:
+{} to {}	{} a {}
+{} transfers are still running in the explorer, they will be cancelled.	Aún hay {} transferencias en curso en el explorador, se cancelarán.
+{} will be deleted. History and logs stay on disk, a schedule is removed as well.	Se eliminará {}. El historial y los registros permanecen en el disco; también se quita la programación.
+{} will be deleted. Jobs still using it prevent this.	Se eliminará {}. Los trabajos que aún lo usen lo impiden.

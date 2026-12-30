@@ -1,0 +1,644 @@
+ Loading ...	 Laden ...
+ No option matches.	 Geen optie komt overeen.
+ No subfolders.	 Geen submappen.
+ No type matches.	 Geen type komt overeen.
+ and {} more	 en nog {}
+ {} could not be set.	 {} konden niet worden ingesteld.
+"At startup" needs admin rights and is not offered. Use daily (missed runs catch up) or "At logon".	"Bij opstarten" vereist beheerdersrechten en wordt niet aangeboden. Gebruik dagelijks (gemiste uitvoeringen worden ingehaald) of "Bij aanmelden".
+, {} hidden	, {} verborgen
+1 entry	1 item
+1 job is still running, it will be cancelled.	1 taak is nog bezig en wordt geannuleerd.
+1 job running	1 taak actief
+A group {name} already exists.	Er bestaat al een groep {name}.
+A key is stored.	Er is een sleutel opgeslagen.
+A master password is already set.	Er is al een hoofdwachtwoord ingesteld.
+A remote of this job is in use by another run.	Een Remote van deze taak is in gebruik door een andere uitvoering.
+A scheduled sync only runs with a valid approval, otherwise the run is skipped.	Een geplande sync draait alleen met een geldige goedkeuring, anders wordt de uitvoering overgeslagen.
+A sync needs an approved dry run first.	Voor een sync is eerst een goedgekeurde proefrun nodig.
+About	Info
+About Syncject	Info over Syncject
+Access to the update server	Toegang tot de updateserver
+Access violation	Toegangsfout
+Active	Actief
+Active (off: no start, scheduled runs are skipped)	Actief (uit: start niet, geplande uitvoeringen worden overgeslagen)
+Address	Adres
+Advanced	Geavanceerd
+All options	Alle opties
+Already exists	Bestaat al
+An update is being installed, the explorer is off until then.	Er wordt een update geïnstalleerd, de verkenner is zolang uitgeschakeld.
+Apply	Toepassen
+Approval missing, scheduled sync will be skipped	Goedkeuring ontbreekt, geplande sync wordt overgeslagen
+Approve and run	Goedkeuren en uitvoeren
+Approve despite the errors	Ondanks de fouten goedkeuren
+Approve only	Alleen goedkeuren
+At logon	Bij aanmelden
+At startup	Bij opstarten
+Automatic (language of Windows)	Automatisch (taal van Windows)
+Backup loaded	Back-up geladen
+Bandwidth	Bandbreedte
+C++ exception	C++-uitzondering
+Cancel	Annuleren
+Cannot determine the app folder: {detail}	Kan de map van de app niet bepalen: {detail}
+Cannot fetch the host key of {host}:{port}: {detail}	Kan de hostsleutel van {host}:{port} niet ophalen: {detail}
+Cannot list the folder {path}: {detail}	Kan de inhoud van de map {path} niet weergeven: {detail}
+Cannot open {path}: {detail}	Kan {path} niet openen: {detail}
+Cannot point to other remotes of Syncject, only to local paths.	Kan niet naar andere Remotes van Syncject verwijzen, alleen naar lokale paden.
+Cannot read back the renewed token at {path}: {detail}	Kan het vernieuwde token in {path} niet teruglezen: {detail}
+Cannot read the configuration {path}: {detail}	Kan de configuratie {path} niet lezen: {detail}
+Cannot read the file {path}: {detail}	Kan het bestand {path} niet lezen: {detail}
+Cannot read the history {path}: {detail}	Kan de geschiedenis {path} niet lezen: {detail}
+Cannot read the key file {path}: {detail}	Kan het sleutelbestand {path} niet lezen: {detail}
+Cannot read the log {path}: {detail}	Kan het logboek {path} niet lezen: {detail}
+Cannot run rclone: {detail}	Kan rclone niet uitvoeren: {detail}
+Cannot save the configuration: {detail}	Kan de configuratie niet opslaan: {detail}
+Cannot start {what}: {detail}	Kan {what} niet starten: {detail}
+Cannot write rclone to {path}: {detail}	Kan rclone niet naar {path} schrijven: {detail}
+Cannot write the history {path}: {detail}	Kan de geschiedenis {path} niet schrijven: {detail}
+Cannot write {what} at {path}: {detail}	Kan {what} niet schrijven in {path}: {detail}
+Change	Wijzigen
+Change master password	Hoofdwachtwoord wijzigen
+Change master password...	Hoofdwachtwoord wijzigen...
+Check automatically, every	Automatisch controleren, elke
+Check for updates first.	Controleer eerst op updates.
+Check for updates...	Controleren op updates...
+Check host key	Hostsleutel controleren
+Check now	Nu controleren
+Checking ...	Controleren ...
+Checks	Controles
+Checksum does not match: {name}	Controlesom komt niet overeen: {name}
+Choose SSH key	SSH-sleutel kiezen
+Choose folder	Map kiezen
+Choose hidden files...	Verborgen bestanden kiezen...
+Choose key...	Sleutel kiezen...
+Choose rclone.exe	rclone.exe kiezen
+Classic	Classic
+Clear search	Zoekopdracht wissen
+Close	Sluiten
+Close window	Venster sluiten
+Command	Opdracht
+Compare it with the server (ssh-keygen -lf on the host key) before you trust it.	Vergelijk deze met de server (ssh-keygen -lf op de hostsleutel) voordat je deze vertrouwt.
+Compiled on	Gecompileerd op
+Confirmed for this host and port.	Bevestigd voor deze host en poort.
+Connect timeout	Time-out bij verbinden
+Connecting	Bij verbinden
+Connection	Verbinding
+Connection test failed: {detail}	Verbindingstest mislukt: {detail}
+Copied	Gekopieerd
+Copied new	Nieuw gekopieerd
+Copy	Kopiëren
+Copy path	Pad kopiëren
+Copy to clipboard	Naar klembord kopiëren
+Copy to the other column	Naar de andere kolom kopiëren
+Copy {} to {}	{} naar {} kopiëren
+Could not replace {path}: {detail}	Kan {path} niet vervangen: {detail}
+Could not restart Syncject: {detail}	Kan Syncject niet opnieuw starten: {detail}
+Create	Maken
+Create job	Taak maken
+Credentials not readable	Aanmeldgegevens niet leesbaar
+Ctrl	Ctrl
+Ctrl+L	Ctrl+L
+Ctrl+N	Ctrl+N
+Current password	Huidig wachtwoord
+Customize toolbar ...	Werkbalk aanpassen ...
+Cut	Knippen
+Daily	Dagelijks
+Daily {}	Dagelijks {}
+Dark themes	Donkere thema's
+Data: {}	Gegevens: {}
+Date updated	Datum bijgewerkt
+Default	Standaard
+Default: {}	Standaard: {}
+Defaults	Standaardwaarden
+Del	Del
+Delete	Verwijderen
+Delete at most	Maximaal verwijderen
+Delete credentials?	Aanmeldgegevens verwijderen?
+Delete for good?	Definitief verwijderen?
+Delete from history	Uit geschiedenis verwijderen
+Delete group	Groep verwijderen
+Delete group {}? The jobs are kept and end up without a group.	Groep {} verwijderen? De taken blijven behouden en komen zonder groep te staan.
+Delete job?	Taak verwijderen?
+Delete on the target	Verwijderen op het doel
+Delete remote?	Remote verwijderen?
+Delete run?	Uitvoering verwijderen?
+Delete the stored value	Opgeslagen waarde verwijderen
+Deleted	Verwijderd
+Deletes files on the target that are missing in the source.	Verwijdert op het doel bestanden die in de bron ontbreken.
+Deletes on the target what the source lacks. At most	Verwijdert op het doel wat in de bron ontbreekt. Maximaal
+Details	Details
+Details and history	Details en geschiedenis
+Discard	Negeren
+Discard changes?	Wijzigingen negeren?
+Domain	Domein
+Don't list the target first (good for few files into a large target)	Doel niet eerst weergeven (goed voor weinig bestanden naar een groot doel)
+Download	Downloaden
+Download to	Downloaden naar
+Download to...	Downloaden naar...
+Downloading ...	Downloaden ...
+Drawing: CPU, no graphics card	Tekenen: CPU, geen grafische kaart
+Drawing: WebGL in the browser	Tekenen: WebGL in de browser
+Dry run	Proefrun
+Dry run: {}	Proefrun: {}
+Duplicate...	Dupliceren...
+Edit	Bewerken
+Edit job: {}	Taak bewerken: {}
+Edit remote: {}	Remote bewerken: {}
+Edit...	Bewerken...
+Enter	Enter
+Enter drive_id and drive_type under Advanced, rclone does not detect them here.	Vul drive_id en drive_type in onder Geavanceerd, rclone detecteert ze hier niet.
+Enter the Windows password again (edit job)	Voer het Windows-wachtwoord opnieuw in (taak bewerken)
+Enter the Windows password for "Run whether user is logged on or not".	Voer het Windows-wachtwoord in voor "Uitvoeren ongeacht of gebruiker is aangemeld".
+Enter the time as HH:MM, e.g. 02:30.	Voer de tijd in als UU:MM, bijv. 02:30.
+Error	Fout
+Errors	Fouten
+Every	Elke
+Every few minutes or hours	Om de paar minuten of uren
+Every {} h from {}	Elke {} uur vanaf {}
+Every {} min from {}	Elke {} min. vanaf {}
+Exclude	Uitsluiten
+Exit	Afsluiten
+Exit Syncject?	Syncject afsluiten?
+Explorer	Verkenner
+Fast listing (fewer requests, more memory)	Snel weergeven (minder aanvragen, meer geheugen)
+Fault in a Windows component	Fout in een Windows-onderdeel
+Fetch again	Opnieuw ophalen
+File	Bestand
+Files	Bestanden
+Filters	Filters
+Find...	Zoeken...
+Folder created	Map gemaakt
+Folder deleted	Map verwijderd
+Folder icons	Mappictogrammen
+Folder icons can only be repaired on a local target.	Mappictogrammen kunnen alleen op een lokaal doel worden hersteld.
+Folder on {}	Map op {}
+Font	Lettertype
+Font size	Tekengrootte
+For folders the choice applies to every file inside. What only exists on the target is always kept.	Bij mappen geldt de keuze voor elk bestand erin. Wat alleen op het doel staat, blijft altijd behouden.
+Forgot password?	Wachtwoord vergeten?
+Fri	vr
+From	Vanaf
+General	Algemeen
+GitHub does not accept further requests from here right now. Please try again in an hour.	GitHub accepteert op dit moment geen verdere aanvragen vanaf hier. Probeer het over een uur opnieuw.
+Goes only to Task Scheduler, Syncject does not store it.	Gaat alleen naar Taakplanner, Syncject slaat het niet op.
+Group	Groep
+Group name	Groepsnaam
+Help	Help
+Hidden files	Verborgen bestanden
+Hide	Verbergen
+Hide names starting with a dot (.git, .ssh)	Namen die met een punt beginnen verbergen (.git, .ssh)
+Hide password	Wachtwoord verbergen
+Hide protected system files and the names below	Beveiligde systeembestanden en de onderstaande namen verbergen
+Host	Host
+Host key	Hostsleutel
+Illegal instruction	Ongeldige instructie
+Include beta versions	Ook bètaversies
+Include subfolders	Inclusief submappen
+Install	Installeren
+Installed: {} ({})	Geïnstalleerd: {} ({})
+Interval between 5 minutes and 7 days.	Interval tussen 5 minuten en 7 dagen.
+Invalid name: {name}	Ongeldige naam: {name}
+Invalid release address: {url}	Ongeldig release-adres: {url}
+Job	Taak
+Job disabled	Taak uitgeschakeld
+Jobs	Taken
+Jobs using an online service (OAuth) cannot be scheduled.	Taken met een online service (OAuth) kunnen niet worden gepland.
+Jobs using an online service with browser sign-in cannot be scheduled.	Taken met een online service met aanmelding via de browser kunnen niet worden gepland.
+Keep it	Behouden
+Key for scheduled runs missing, save the job again	Sleutel voor geplande uitvoeringen ontbreekt, sla de taak opnieuw op
+Key passphrase	Wachtwoordzin
+Kind	Type
+Language	Taal
+Large	Groot
+Large (125 %)	Groot (125 %)
+Later	Later
+Licenses	Licenties
+Light and dark like Windows	Licht en donker zoals Windows
+Light and dark like the browser	Licht en donker zoals de browser
+Light themes	Lichte thema's
+Link skipped	Koppeling overgeslagen
+List with details	Lijst met details
+Loading ...	Laden ...
+Loading a file to open it ...	Bestand laden om te openen ...
+Loading the report ...	Rapport laden ...
+Location	Locatie
+Lock	Vergrendelen
+Lock window size	Venstergrootte vergrendelen
+Locking needs a master password. You can set one up in the File menu.	Voor vergrendelen is een hoofdwachtwoord nodig. Je kunt er een instellen in het menu Bestand.
+Log: {}	Logboek: {}
+Master password	Hoofdwachtwoord
+Maximize	Maximaliseren
+Medium	Middelgroot
+Menu	Menu
+Menu bar	Menubalk
+Menu in the title bar	Menu in de titelbalk
+Message	Bericht
+Minimize	Minimaliseren
+Missing in the release folder: {name}	Ontbreekt in de release-map: {name}
+Missing in the release: {name}	Ontbreekt in de release: {name}
+Missing: {}	Ontbreekt: {}
+Mode	Modus
+Modified	Gewijzigd
+Mon	ma
+Move	Verplaatsen
+Move down	Omlaag
+Move schedule here	Planning hierheen halen
+Move to	Verplaatsen naar
+Move to the other column	Naar de andere kolom verplaatsen
+Move to...	Verplaatsen naar...
+Move up	Omhoog
+Move {} entries, folder on the same side:	{} items verplaatsen, map aan dezelfde kant:
+Move {} to {}	{} naar {} verplaatsen
+Move {}, folder on the same side:	{} verplaatsen, map aan dezelfde kant:
+Moved	Verplaatst
+Name	Naam
+New folder	Nieuwe map
+New folder...	Nieuwe map...
+New group	Nieuwe groep
+New group...	Nieuwe groep...
+New job	Nieuwe taak
+New job in this group...	Nieuwe taak in deze groep...
+New job...	Nieuwe taak...
+New job: {}	Nieuwe taak: {}
+New password	Nieuw wachtwoord
+New remote	Nieuwe Remote
+New remote...	Nieuwe Remote...
+New version of rclone	Nieuwe versie van rclone
+Next run	Volgende uitvoering
+Next run {}	Volgende uitvoering {}
+Next run: {}, {}	Volgende uitvoering: {}, {}
+No	Nee
+No group	Geen groep
+No job running	Geen taak actief
+No jobs yet.	Nog geen taken.
+No master password has been set yet.	Er is nog geen hoofdwachtwoord ingesteld.
+No output in this session yet.	Nog geen uitvoer in deze sessie.
+No remotes yet. A remote is a server or online storage that jobs sync with.	Nog geen Remotes. Een Remote is een server of online opslag waarmee taken synchroniseren.
+No runs yet.	Nog geen uitvoeringen.
+No target	Geen doel
+Normal	Normaal
+Not a valid duration, for example 30s, 5m or 1h30m.	Geen geldige duur, bijvoorbeeld 30s, 5m of 1h30m.
+Not a valid size, for example 10M or 1.5G.	Geen geldige grootte, bijvoorbeeld 10M of 1.5G.
+Not confirmed yet, the test will ask.	Nog niet bevestigd, bij het testen wordt ernaar gevraagd.
+Not in the archive: {name}	Niet in het archief: {name}
+Not while a job or a transfer is running.	Niet mogelijk terwijl een taak of overdracht actief is.
+Nothing found.	Niets gevonden.
+Nothing selected.	Niets geselecteerd.
+Nothing to transfer	Niets over te dragen
+Notice	Melding
+On weekdays	Op weekdagen
+One name per line, * and ? are allowed, e.g. ~$* for Office lock files.	Eén naam per regel, * en ? zijn toegestaan, bijv. ~$* voor vergrendelingsbestanden van Office.
+One pattern per line. Browser/** matches every level, /Browser/** only the root.	Eén patroon per regel. Browser/** geldt op elk niveau, /Browser/** alleen in de hoofdmap.
+Only new	Alleen nieuwe
+Only these	Alleen deze
+Open	Openen
+Open a folder in the other column first.	Open eerst een map in de andere kolom.
+Open data folder	Gegevensmap openen
+Open last log	Laatste logboek openen
+Open log	Logboek openen
+Other type	Ander type
+Overwrite	Overschrijven
+Own file...	Eigen bestand...
+Password	Wachtwoord
+Password or key, one is enough.	Wachtwoord of sleutel, één is genoeg.
+Password or token	Wachtwoord of token
+Paste	Plakken
+Path left	Pad links
+Path right	Pad rechts
+Pick a job on the left.	Kies links een taak.
+Pick at least one weekday.	Kies minstens één weekdag.
+Please enter a number.	Voer een getal in.
+Please enter a whole number.	Voer een geheel getal in.
+Please wait ...	Even geduld ...
+Port	Poort
+Recent runs	Recente uitvoeringen
+Release tool: {path}: {detail}	Release-hulpprogramma: {path}: {detail}
+Release {version} has no update information.	Release {version} heeft geen update-informatie.
+Reload	Opnieuw laden
+Remotes	Remotes
+Remove	Verwijderen
+Remove master password	Hoofdwachtwoord verwijderen
+Remove master password...	Hoofdwachtwoord verwijderen...
+Rename	Hernoemen
+Rename group	Groep hernoemen
+Rename...	Hernoemen...
+Repair folder icons on the target	Mappictogrammen op het doel herstellen
+Repeat new password	Nieuw wachtwoord herhalen
+Replaced	Vervangen
+Restore	Herstellen
+Result	Resultaat
+Run now	Nu uitvoeren
+Run on a schedule via Windows Task Scheduler, even when Syncject is closed	Volgens planning uitvoeren via Windows Taakplanner, ook als Syncject gesloten is
+Run whether user is logged on or not	Uitvoeren ongeacht of gebruiker is aangemeld
+Running for	Looptijd
+Running job	Actieve taak
+Running jobs are being cancelled and saved.	Actieve taken worden geannuleerd en opgeslagen.
+SSH key	SSH-sleutel
+Sat	za
+Save	Opslaan
+Saving ...	Opslaan ...
+Schedule	Planning
+Schedule active	Planning actief
+Schedule paused	Planning onderbroken
+Scheduled on {host}	Gepland op {host}
+Scheduled on {}. It runs there, not here.	Gepland op {}. De taak draait daar, niet hier.
+Scheduled run skipped: {}	Geplande uitvoering overgeslagen: {}
+Search	Zoeken
+Search options	Opties zoeken
+Search: {}	Zoeken: {}
+Select all	Alles selecteren
+Server error {status}: {url}	Serverfout {status}: {url}
+Server not reachable: {detail}	Server niet bereikbaar: {detail}
+Set	Ingesteld
+Set up	Instellen
+Set up a master password there and copy the folder again, or start here without the stored credentials.	Stel daar een hoofdwachtwoord in en kopieer de map opnieuw, of begin hier zonder de opgeslagen aanmeldgegevens.
+Set up master password	Hoofdwachtwoord instellen
+Set up master password...	Hoofdwachtwoord instellen...
+Shaded bars	Balken met kleurverloop
+Show hidden files	Verborgen bestanden tonen
+Show labels	Labels tonen
+Show log	Logboek tonen
+Show password	Wachtwoord tonen
+Show report...	Rapport tonen...
+Show toolbar	Werkbalk tonen
+Sign in	Aanmelden
+Sign in again	Opnieuw aanmelden
+Sign in with the provider in your browser ...	Meld je in je browser aan bij de provider ...
+Sign-in	Aanmelding
+Sign-in refused: no access to the releases.	Aanmelding geweigerd: geen toegang tot de releases.
+Signing in with the provider failed: {detail}	Aanmelden bij de provider is mislukt: {detail}
+Single menu button	Eén menuknop
+Size	Grootte
+Size:	Grootte:
+Skip Windows system folders (System Volume Information, recycle bin)	Windows-systeemmappen overslaan (System Volume Information, prullenbak)
+Slightly larger (110 %)	Iets groter (110 %)
+Small	Klein
+Small (90 %)	Klein (90 %)
+Source	Bron
+Source and target are the same folder.	Bron en doel zijn dezelfde map.
+Source is the left column, target the right	Bron is de linkerkolom, doel de rechter
+Source is the right column, target the left	Bron is de rechterkolom, doel de linker
+Source path	Bronpad
+Stack overflow	Stackoverloop
+Start	Starten
+Start without credentials	Beginnen zonder aanmeldgegevens
+Started	Gestart
+State	Status
+Stop asking	Niet meer vragen
+Sun	zo
+Swap source and target	Bron en doel omwisselen
+Sync and back up files with rclone	Bestanden synchroniseren en back-uppen met rclone
+Syncject can download version {} from rclone.org now (about {} MB). It then checks that the file is unchanged.	Syncject kan versie {} nu van rclone.org downloaden (ongeveer {} MB). Daarna wordt gecontroleerd of het bestand ongewijzigd is.
+Syncject cannot be locked while a job or a transfer is running.	Syncject kan niet worden vergrendeld terwijl een taak of overdracht actief is.
+Syncject cannot be updated while a job is running.	Syncject kan niet worden bijgewerkt terwijl een taak actief is.
+Syncject cannot start	Syncject kan niet starten
+Syncject crashed last time	Syncject is de vorige keer vastgelopen
+Syncject is already running from this folder.	Syncject wordt al vanuit deze map uitgevoerd.
+Syncject is locked. Unlock it first.	Syncject is vergrendeld. Ontgrendel het eerst.
+Syncject is up to date.	Syncject is up-to-date.
+Syncject sets --{flag} itself, it is not allowed in a job.	Syncject stelt --{flag} zelf in, deze is niet toegestaan in een taak.
+Syncject then asks for it at every start. Without it nobody gets at the stored credentials, not even you. Scheduled runs keep working without input.	Syncject vraagt er dan bij elke start om. Zonder dit wachtwoord komt niemand bij de opgeslagen aanmeldgegevens, ook jij niet. Geplande uitvoeringen blijven werken zonder invoer.
+Syncject then starts without a password. The credentials stay encrypted, your Windows account on this PC keeps the key. Anyone at your signed-in PC can then use Syncject.	Syncject start dan zonder wachtwoord. De aanmeldgegevens blijven versleuteld, je Windows-account op deze pc bewaart de sleutel. Iedereen achter je aangemelde pc kan Syncject dan gebruiken.
+Syncject transfers files with rclone, a separate free program. No jobs can run without it.	Syncject draagt bestanden over met rclone, een apart gratis programma. Zonder rclone kunnen er geen taken draaien.
+Table	Tabel
+Target	Doel
+Target path	Doelpad
+Task Scheduler denies access.	Taakplanner weigert de toegang.
+Task Scheduler error ({code}).	Fout in Taakplanner ({code}).
+Task missing in Task Scheduler, save the job again	Geplande taak ontbreekt in Taakplanner, sla de taak opnieuw op
+Task points to another folder, save the job again	Geplande taak verwijst naar een andere map, sla de taak opnieuw op
+Test connection	Verbinding testen
+Testing ...	Testen ...
+That did not work	Dat is niet gelukt
+The Windows account could not be determined: {detail}	Kan het Windows-account niet bepalen: {detail}
+The app folder {path} is not writable. Put Syncject in a folder you can write to.	De map van de app {path} is niet beschrijfbaar. Zet Syncject in een map waarin je kunt schrijven.
+The app folder {} is not writable. Put Syncject in a folder you can write to.	De map van de app {} is niet beschrijfbaar. Zet Syncject in een map waarin je kunt schrijven.
+The chosen SSH key is gone. Please choose it again.	De gekozen SSH-sleutel is er niet meer. Kies deze opnieuw.
+The configuration was damaged, the backup was loaded instead. The broken file was moved to {}.	De configuratie was beschadigd, in plaats daarvan is de back-up geladen. Het kapotte bestand is verplaatst naar {}.
+The configuration {path} is damaged and there is no backup: {detail}	De configuratie {path} is beschadigd en er is geen back-up: {detail}
+The connection works.	De verbinding werkt.
+The download was cancelled.	Het downloaden is geannuleerd.
+The download was cut off. Please try again.	Het downloaden is afgebroken. Probeer het opnieuw.
+The downloaded file is not a valid ZIP archive.	Het gedownloade bestand is geen geldig ZIP-archief.
+The downloaded file is not the expected one and was discarded.	Het gedownloade bestand is niet het verwachte en is verwijderd.
+The dry run failed. The log tells you why.	De proefrun is mislukt. In het logboek staat waarom.
+The dry run had {count} errors.	De proefrun had {count} fouten.
+The dry run was cancelled and cannot be approved.	De proefrun is geannuleerd en kan niet worden goedgekeurd.
+The event loop could not be started: 	De gebeurtenislus kon niet worden gestart: 
+The event loop was aborted: 	De gebeurtenislus is afgebroken: 
+The explorer's rclone service does not respond.	De rclone-service van de verkenner reageert niet.
+The explorer's rclone service does not start: {detail}	De rclone-service van de verkenner start niet: {detail}
+The explorer's rclone service refuses access.	De rclone-service van de verkenner weigert de toegang.
+The field {field} is a secret. Enter it in its password field, not as a plain value.	Het veld {field} is geheim. Voer het in het wachtwoordveld in, niet als gewone waarde.
+The field {field} must not contain a line break.	Het veld {field} mag geen regeleinde bevatten.
+The file is locked by another program right now and cannot be opened (for example by Windows itself). rclone says: {detail}	Het bestand is nu door een ander programma vergrendeld en kan niet worden geopend (bijvoorbeeld door Windows zelf). rclone meldt: {detail}
+The group needs a name.	De groep heeft een naam nodig.
+The group no longer exists.	De groep bestaat niet meer.
+The history entry and its log file will be deleted.	Het item in de geschiedenis en het logbestand worden verwijderd.
+The job has changed since the dry run. Start a new dry run.	De taak is sinds de proefrun gewijzigd. Start een nieuwe proefrun.
+The job is already running.	De taak is al actief.
+The job is disabled.	De taak is uitgeschakeld.
+The job is running on its schedule and writes its log to a file.	De taak wordt volgens planning uitgevoerd en schrijft het logboek naar een bestand.
+The job is running.	De taak is actief.
+The job needs an approved dry run before the next run.	Voor de volgende uitvoering heeft de taak een goedgekeurde proefrun nodig.
+The job {job} is disabled.	De taak {job} is uitgeschakeld.
+The job's lock file cannot be created: {detail}	Kan het vergrendelingsbestand van de taak niet maken: {detail}
+The key for scheduled runs cannot be opened here.	De sleutel voor geplande uitvoeringen kan hier niet worden geopend.
+The key for scheduled runs could not be saved: {detail}	Kan de sleutel voor geplande uitvoeringen niet opslaan: {detail}
+The key for scheduled runs is missing.	De sleutel voor geplande uitvoeringen ontbreekt.
+The key for scheduled runs no longer matches the vault.	De sleutel voor geplande uitvoeringen past niet meer bij de kluis.
+The list of opened files cannot be saved: {detail}	Kan de lijst met geopende bestanden niet opslaan: {detail}
+The master password has been changed.	Het hoofdwachtwoord is gewijzigd.
+The master password is removed, Syncject starts without it from now on.	Het hoofdwachtwoord is verwijderd, Syncject start voortaan zonder.
+The master password is set up.	Het hoofdwachtwoord is ingesteld.
+The option --{flag} is a secret. Enter it in its password field, not as a plain value.	De optie --{flag} is geheim. Voer deze in het wachtwoordveld in, niet als gewone waarde.
+The password must not be empty.	Het wachtwoord mag niet leeg zijn.
+The password needs at least {} characters.	Het wachtwoord moet minstens {} tekens bevatten.
+The program is being closed.	Het programma wordt afgesloten.
+The program kept running or was just being closed.	Het programma bleef actief of werd net afgesloten.
+The remote is still used by these jobs: {jobs}	De Remote wordt nog gebruikt door deze taken: {jobs}
+The repeated password does not match yet.	Het herhaalde wachtwoord komt nog niet overeen.
+The report is in {}.	Het rapport staat in {}.
+The server shows a different host key than stored. Check the remote before you trust it again.	De server toont een andere hostsleutel dan is opgeslagen. Controleer de Remote voordat je deze weer vertrouwt.
+The sign-in has expired. Please sign in again.	De aanmelding is verlopen. Meld je opnieuw aan.
+The signing key is invalid: {detail}	De ondertekeningssleutel is ongeldig: {detail}
+The stored passwords and keys will be deleted, remotes and jobs are kept. You then enter the passwords again. A sync needs a dry run again before its next run. Really delete?	De opgeslagen wachtwoorden en sleutels worden verwijderd, Remotes en taken blijven behouden. Daarna voer je de wachtwoorden opnieuw in. Een sync heeft voor de volgende uitvoering weer een proefrun nodig. Echt verwijderen?
+The target already has: {}	Op het doel bestaat al: {}
+The task could not be created ({code}).	Kan de geplande taak niet maken ({code}).
+The task is missing in Task Scheduler.	De geplande taak ontbreekt in Taakplanner.
+The update information is not signed by the publisher.	De update-informatie is niet ondertekend door de uitgever.
+The vault is damaged.	De kluis is beschadigd.
+The window could not be opened: 	Het venster kon niet worden geopend: 
+There is a newer version.	Er is een nieuwere versie.
+These {} entries will be deleted for good, no recycle bin:	Deze {} items worden definitief verwijderd, zonder prullenbak:
+This PC	Deze pc
+This account may not log on as a batch job (policy). Running without logon is not possible here.	Dit account mag zich niet aanmelden als batchtaak (beleid). Uitvoeren zonder aanmelding kan hier niet.
+This change voids the approval, the next run needs a new dry run.	Door deze wijziging vervalt de goedkeuring, voor de volgende uitvoering is een nieuwe proefrun nodig.
+This entry will be deleted for good, no recycle bin:	Dit item wordt definitief verwijderd, zonder prullenbak:
+This folder is empty.	Deze map is leeg.
+This folder was used without a master password on another PC or under another Windows account. Its credentials can only be opened there.	Deze map is zonder hoofdwachtwoord gebruikt op een andere pc of onder een ander Windows-account. De aanmeldgegevens kunnen alleen daar worden geopend.
+This installation is distributed centrally. The update comes from IT and not through Syncject.	Deze installatie wordt centraal gedistribueerd. De update komt van de IT-afdeling en niet via Syncject.
+This is what Syncject runs for this job. Secrets are not shown.	Dit voert Syncject uit voor deze taak. Geheimen worden niet getoond.
+This is what the run would change. Nothing has happened yet.	Dit zijn de wijzigingen die de uitvoering zou aanbrengen. Er is nog niets gebeurd.
+This job no longer exists.	Deze taak bestaat niet meer.
+This needs a master password first.	Hiervoor is eerst een hoofdwachtwoord nodig.
+This opened file is no longer known.	Dit geopende bestand is niet meer bekend.
+This remote is not available in the explorer (OAuth or SFTP without host key).	Deze Remote is niet beschikbaar in de verkenner (OAuth of SFTP zonder hostsleutel).
+This remote no longer exists.	Deze Remote bestaat niet meer.
+This remote was changed. The explorer picks it up as soon as the running transfer is done.	Deze Remote is gewijzigd. De verkenner neemt dit over zodra de lopende overdracht klaar is.
+This run is no longer in the history.	Deze uitvoering staat niet meer in de geschiedenis.
+This run no longer exists.	Deze uitvoering bestaat niet meer.
+This run was not a dry run.	Deze uitvoering was geen proefrun.
+Thu	do
+Tiles	Tegels
+Time	Tijd
+Timeout	Time-out
+Toolbar entries (check = visible)	Werkbalkitems (vinkje = zichtbaar)
+Transfer	Overdracht
+Transfers	Overdrachten
+Trust	Vertrouwen
+Tue	di
+Type	Type
+Undo	Ongedaan maken
+Unexpected answer from the server: {detail}	Onverwacht antwoord van de server: {detail}
+Unknown remote type: {backend}	Onbekend type Remote: {backend}
+Unknown type: {}	Onbekend type: {}
+Unlock	Ontgrendelen
+Unlock Syncject	Syncject ontgrendelen
+Unsaved changes in "{}" will be lost.	Niet-opgeslagen wijzigingen in "{}" gaan verloren.
+Up one level	Een niveau omhoog
+Update	Update
+Upload	Uploaden
+Use this folder	Deze map gebruiken
+Used by	Gebruikt door
+User	Gebruiker
+Vendor	Leverancier
+Version	Versie
+Version {} is available	Versie {} is beschikbaar
+Version {} is available.	Versie {} is beschikbaar.
+Very large (150 %)	Zeer groot (150 %)
+View	Beeld
+Waiting for rclone ...	Wachten op rclone ...
+Warning	Waarschuwing
+Warning: the host key of {} has changed. Either the server was reinstalled or someone is impersonating it. Only trust it if you know why.	Waarschuwing: de hostsleutel van {} is gewijzigd. De server is opnieuw geïnstalleerd of iemand doet zich als de server voor. Vertrouw de sleutel alleen als je weet waarom.
+Wed	wo
+Weekdays	Weekdagen
+When	Wanneer
+Which kind of remote?	Welk soort Remote?
+Will be deleted on save.	Wordt bij opslaan verwijderd.
+Window size is locked, click to unlock	Venstergrootte is vergrendeld, klik om te ontgrendelen
+Windows password	Windows-wachtwoord
+Windows rejects the password.	Windows weigert het wachtwoord.
+Without details the built-in read access applies.	Zonder gegevens geldt de ingebouwde leestoegang.
+Would copy	Zou kopiëren
+Would create folder	Zou map maken
+Would delete	Zou verwijderen
+Would delete folder	Zou map verwijderen
+Would move	Zou verplaatsen
+Would update date	Zou datum bijwerken
+Wrong password.	Onjuist wachtwoord.
+Yes	Ja
+You have changes that are not saved yet.	Je hebt wijzigingen die nog niet zijn opgeslagen.
+You have rclone {}. This version of Syncject is tested with {}.	Je hebt rclone {}. Deze versie van Syncject is getest met {}.
+and {} more	en nog {}
+and {} more, see the log	en nog {}, zie het logboek
+approval missing	goedkeuring ontbreekt
+approval missing, dry run needed	goedkeuring ontbreekt, proefrun nodig
+cancelled	geannuleerd
+cancelled, {}	geannuleerd, {}
+copy {}	{} kopiëren
+copy: add to the target, delete nothing	copy: aan het doel toevoegen, niets verwijderen
+days	dagen
+disabled	uitgeschakeld
+done	gereed
+dry run	proefrun
+error	fout
+error before start	fout vóór de start
+error, see history	fout, zie geschiedenis
+error, {}	fout, {}
+files, empty: all	bestanden, leeg: alle
+finished	voltooid
+for example 10M, empty means unlimited	bijvoorbeeld 10M, leeg betekent onbeperkt
+host key missing, save it in the remote	hostsleutel ontbreekt, sla deze op in de Remote
+hours	uur
+in parallel, empty means rclone default	tegelijk, leeg betekent standaard van rclone
+installed for all users	geïnstalleerd voor alle gebruikers
+installed for this user	geïnstalleerd voor deze gebruiker
+job no longer exists	taak bestaat niet meer
+key missing	sleutel ontbreekt
+key missing, save the job again in Syncject	sleutel ontbreekt, sla de taak opnieuw op in Syncject
+last {} of {} lines	laatste {} van {} regels
+manual	handmatig
+minutes	minuten
+move {}	{} verplaatsen
+never run	nooit uitgevoerd
+no schedule	geen planning
+not known to rclone, passed on anyway	onbekend bij rclone, wordt toch doorgegeven
+off	uit
+on	aan
+one per line	één per regel
+online service cannot be scheduled	online service kan niet worden gepland
+online service, not available in the explorer	online service, niet beschikbaar in de verkenner
+or new group	of nieuwe groep
+portable	portable
+rclone cannot be replaced while it is running.	rclone kan niet worden vervangen terwijl het actief is.
+rclone could not obscure a password: {detail}	rclone kon een wachtwoord niet verhullen: {detail}
+rclone did not list the deletions because of errors. The real sync would not delete anything either.	rclone heeft de verwijderingen niet weergegeven vanwege fouten. De echte sync zou dan ook niets verwijderen.
+rclone is missing	rclone ontbreekt
+rclone is missing, download...	rclone ontbreekt, downloaden...
+rclone is missing. Expected at {path}.	rclone ontbreekt. Verwacht op {path}.
+rclone not found	rclone niet gevonden
+rclone returned unexpected data ({what}): {detail}	rclone heeft onverwachte gegevens geleverd ({what}): {detail}
+rclone says: {detail}	rclone meldt: {detail}
+running	actief
+running (scheduled)	actief (gepland)
+running, {} %	actief, {} %
+schedule belongs to another computer	planning hoort bij een andere computer
+scheduled	gepland
+seconds until connected	seconden tot verbinding
+seconds without data	seconden zonder gegevens
+signed in	aangemeld
+skipped	overgeslagen
+skipped, {}	overgeslagen, {}
+still running	nog actief
+stored	opgeslagen
+sync then deletes on the target only what matches these patterns.	sync verwijdert dan op het doel alleen wat met deze patronen overeenkomt.
+sync: make the target equal the source	sync: doel gelijk maken aan bron
+to	naar
+to the left column	naar de linkerkolom
+to the right column	naar de rechterkolom
+to {}	naar {}
+today, {}	vandaag, {}
+tomorrow, {}	morgen, {}
+unknown backend	onbekende backend
+was still running	was nog actief
+with errors	met fouten
+yesterday, {}	gisteren, {}
+{name} already exists here.	{name} bestaat hier al.
+{name} cannot be copied or moved into itself.	{name} kan niet naar zichzelf worden gekopieerd of verplaatst.
+{name} has been changed on the remote in the meantime.	{name} is intussen op de Remote gewijzigd.
+{name} is a folder.	{name} is een map.
+{name} no longer exists.	{name} bestaat niet meer.
+{path} does not match the built-in public key.	{path} komt niet overeen met de ingebouwde openbare sleutel.
+{path} does not report a readable rclone version.	{path} meldt geen leesbare rclone-versie.
+{path} is outside the app folder.	{path} ligt buiten de map van de app.
+{remote} has no host key. Fetch it in the remote form and check it.	{remote} heeft geen hostsleutel. Haal deze op in het Remote-formulier en controleer deze.
+{} active	{} actief
+{} and {} more	{} en nog {}
+{} copy	{} kopie
+{} entries	{} items
+{} folder icons set.	{} mappictogrammen ingesteld.
+{} has been changed on the server in the meantime. Overwrite?	{} is intussen ook op de server gewijzigd. Overschrijven?
+{} has changed. Upload it back to {}?	{} is gewijzigd. Terug uploaden naar {}?
+{} jobs are still running, they will be cancelled.	{} taken zijn nog actief en worden geannuleerd.
+{} jobs running	{} taken actief
+{} left	nog {}
+{} lines	{} regels
+{} of {}	{} van {}
+{} of {} files	{} van {} bestanden
+{} of {} selected, {}	{} van {} geselecteerd, {}
+{} opened files are changed and not uploaded. They are kept, Syncject asks again at the next start.	{} geopende bestanden zijn gewijzigd en niet geüpload. Ze blijven behouden, Syncject vraagt het bij de volgende start opnieuw.
+{} reports this fingerprint:	{} meldt deze vingerafdruk:
+{} to {}	{} naar {}
+{} transfers are still running in the explorer, they will be cancelled.	Er zijn nog {} overdrachten actief in de verkenner, ze worden geannuleerd.
+{} will be deleted. History and logs stay on disk, a schedule is removed as well.	{} wordt verwijderd. Geschiedenis en logboeken blijven op de schijf staan, een planning wordt ook verwijderd.
+{} will be deleted. Jobs still using it prevent this.	{} wordt verwijderd. Taken die deze nog gebruiken, verhinderen dit.

@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/app", "crates/gui", "crates/rclone-fake"]
+exclude = ["vendor"]
+
+[workspace.package]
+edition = "2021"
+version = "1.1.1"
+[profile.dev.package.argon2]
+opt-level = 3
+
+[profile.dev.package.blake2]
+opt-level = 3
+
+# Der Zeichenkern rechnet auf der CPU, ohne Optimierung ruckelt es
+[profile.dev.package.frameject]
+opt-level = 2
+
+[profile.dev.package.egui]
+opt-level = 2

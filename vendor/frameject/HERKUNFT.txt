@@ -1,0 +1,3 @@
+frameject v0.9.9 (Commit 33261ad)
+Unveränderte Kopie, geholt mit hole.ps1. Änderungen gehören ins Repo Frameject und kommen von dort wieder her.
+Fassung für öffentliche Repos, ohne das Merkmal "brand".

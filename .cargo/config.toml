@@ -1,0 +1,6 @@
+# C-Laufzeit statisch in die exe: ohne das importiert syncject.exe VCRUNTIME140.dll und startet
+# auf Rechnern ohne VC++-Redistributable nicht (frisches Windows, Sandbox, schlanke Server).
+# Prüfen: VCRUNTIME140.dll
+# darf nicht in den Importen der exe stehen.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

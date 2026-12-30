@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  MSI for a single user, built by make-release.ps1 with WiX 5. No admin rights needed.
+  Variables: Version, Src (folder with syncject.exe and the texts), Icon
+  Installs to %LOCALAPPDATA%\Programs\Syncject. Settings are kept next to the exe, as in the portable zip.
+  rclone.exe is not part of the package. Syncject downloads it on request, uninstalling removes it, an update keeps it.
+  user-installed.txt only tells the program how it was installed (USER_MARKER in crates/core/src/edition.rs).
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Syncject" Manufacturer="DarkParad0xum" Version="$(Version)" UpgradeCode="9A1E4F8A-57C8-4E98-B2CB-164118736143"
+           Scope="perUser" Language="1033" Codepage="1252" Compressed="yes">
+    <SummaryInformation Description="Syncject, a front end for rclone" Manufacturer="DarkParad0xum" />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Syncject is already installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <Icon Id="syncject.ico" SourceFile="$(Icon)" />
+    <Property Id="ARPPRODUCTICON" Value="syncject.ico" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/DarkParad0xum/Syncject" />
+
+    <!-- Program Files is not redirected for per-user installations, so the folder is spelled out -->
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="UserPrograms" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Syncject" />
+      </Directory>
+    </StandardDirectory>
+
+    <SetProperty Id="RCLONEFOLDER" Value="[INSTALLFOLDER]" Before="RemoveFiles" Sequence="execute"
+                 Condition="REMOVE=&quot;ALL&quot; AND NOT UPGRADINGPRODUCTCODE" />
+
+    <ComponentGroup Id="Program" Directory="INSTALLFOLDER">
+      <Component Id="Exe">
+        <File Id="SyncjectExe" Source="$(Src)\syncject.exe" KeyPath="yes" />
+        <!-- left behind by the built-in updater -->
+        <RemoveFile Id="UpdOld" Name="syncject.exe.old*" On="uninstall" />
+        <RemoveFile Id="UpdNew" Name="syncject.exe.new" On="uninstall" />
+        <!-- RCLONEFOLDER is only set for a real uninstall, without it these entries do nothing -->
+        <RemoveFile Id="Rclone" Property="RCLONEFOLDER" Name="rclone.exe" On="uninstall" />
+        <RemoveFile Id="RcloneOld" Property="RCLONEFOLDER" Name="rclone.exe.old*" On="uninstall" />
+        <RemoveFolder Id="RmInstall" On="uninstall" />
+      </Component>
+      <File Id="Readme" Source="$(Src)\README.txt" />
+      <File Id="Changelog" Source="$(Src)\CHANGELOG.md" />
+      <File Id="Licenses" Source="$(Src)\LICENSES.txt" />
+      <Component Id="UserInstalled">
+        <File Id="UserMarker" Source="$(sys.SOURCEFILEDIR)user-installed.txt" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="StartMenu">
+        <Shortcut Id="StartSyncject" Name="Syncject" Description="A front end for rclone" Target="[#SyncjectExe]" WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue Root="HKMU" Key="Software\Syncject\Installer" Name="StartMenu" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="Syncject">
+      <ComponentGroupRef Id="Program" />
+      <ComponentRef Id="StartMenu" />
+    </Feature>
+  </Package>
+</Wix>

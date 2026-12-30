@@ -1,0 +1,19 @@
+[package]
+name = "syncject-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+syncject-core = { path = "../core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+# Nur die Hinweise von Windows
+tauri-winrt-notification = "0.8.1"
+zeroize = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+windows-sys = { version = "0.61", features = ["Win32_Globalization", "Win32_UI_WindowsAndMessaging"] }
+
+[dev-dependencies]
+syncject-core = { path = "../core", features = ["testutil"] }
+tempfile = "3"

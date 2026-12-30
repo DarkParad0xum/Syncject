@@ -1,0 +1,29 @@
+[package]
+name = "syncject-gui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "syncject"
+path = "src/main.rs"
+
+[dependencies]
+syncject-core = { path = "../core" }
+syncject-app = { path = "../app" }
+frameject = { path = "../../vendor/frameject", default-features = false }
+egui = "0.38"
+image = { version = "0.25", default-features = false, features = ["png"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+serde_json = "1"
+rfd = "0.18.0"
+zeroize = "1"
+# Besitzer der Windows-Dialoge (src/pick.rs), dieselbe Version wie rfd
+raw-window-handle = "0.6"
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[dev-dependencies]
+syncject-core = { path = "../core", features = ["testutil"] }
+tempfile = "3"
